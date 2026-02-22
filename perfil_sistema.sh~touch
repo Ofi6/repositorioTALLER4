@@ -1,0 +1,22 @@
+#!/bin/bash
+
+echo "--- PERFIL DEL SISTEMA ---"
+
+# 7a. Nombre del usuario actual (Variable de sistema)
+echo "Usuario actual: $USER"
+
+# 7b. Nombre de la máquina (Comando dentro de subshell)
+echo "Nombre de la máquina: $(hostname)"
+
+# 7c. Ubicación del bash (Variable de sistema)
+echo "Ubicación del ejecutable Bash: $SHELL"
+
+# 7d. Tiempo encendido del PC (Comando)
+echo "Tiempo que lleva encendido el PC:"
+uptime -p
+
+# 8. Crear carpeta Backup_[fecha]
+# Extraemos la fecha actual sin espacios usando un formato (AñoMesDia_HoraMin)
+FECHA=$(date +"%Y%m%d_%H%M")
+mkdir "Backup_$FECHA"
+echo "Se ha creado la carpeta Backup_$FECHA exitosamente."

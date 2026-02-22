@@ -1,0 +1,147 @@
+    1  apt install git
+    2  git config --list
+    3  git config --global user.name "Ofi"
+    4  git config --global user.email "keaseh43@gmail.com"
+    5  git config -list
+    6  y
+    7  git config --list
+    8  mkdir taller3/
+    9  cd taller 3/
+   10  cd taller3/
+   11  git init
+   12  echo "Primer Repositorio en Github" > README.md
+   13  ls
+   14  ls -a
+   15  cat README.md
+   16  git add .
+   17  git commit -m "Agregue el README.md"
+   18  git remote add origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+   19  git push -u origin master
+   20  apt install neofetch
+   21  sudo apt install neofetch
+   22  sudo apt update
+   23  sudo apt install neofetch
+   24  neofetch
+   25  mkdir taller3_000610959
+   26  cd taller3_000610959
+   27  mkdir Evidencias
+   28  cd Evidencias
+   29  cd taller3_000610959
+   30  git push -u origin master
+   31  clear
+   32  cd taller3_000610959
+   33  cd /home/mint/taller3/taller3_000610959
+   34  touch "bitacora.txt"
+   35  git add .
+   36  git commit -m "Agregue el avanze de los dos primeros puntos"
+   37  neofetch
+   38  cd taller3/
+   39  cd taller3
+   40  clear
+   41  cd taller3
+   42  cd /opt
+   43  mkdir temporal
+   44  sudo mkdir temporal
+   45  cd temporal
+   46  sudo touch no_me_borres.txt
+   47  cd~taller
+   48  cd~/taller
+   49  cd~/taller3
+   50  cd taller3
+   51  sudo mv/opt/temporal/no_me_borres.txt .
+   52  sudo mv /opt /temporal / no_me_borres.txt .
+   53  sudo move/opt/temporal/no_me_borres.txt .
+   54  sudo mv /opt/Temporal/no_me_borres.txt .
+   55  clear
+   56  cd/etc
+   57  cd /etc
+   58  cp hostname ~/taller3/
+   59  cd ~/taller3
+   60  echo "000610959" >> hostname
+   61  cat hostname
+   62  cd ~/taller3
+   63  mv no_me_borres.txt . no_me_borres.txt
+   64  ls-a
+   65  ls -a
+   66  cd taller3
+   67  ls -a
+   68  mkdir taller4/
+   69  cd taller4/
+   70  create evidencias.txt
+   71  touch evidencias.txt
+   72  clear
+   73  mkdir taller4_000610959
+   74  cd taller4_000620959
+   75  cd taller4_000610959
+   76  mkdir taller4_000610959
+   77  cd taller4_000610959
+   78  touch evidencias.txt
+   79  touch confidencial.sh
+   80  cd confidencial.sh
+   81  ls-a
+   82  ls -a
+   83  echo "Acceso Concedido"
+   84  touch bitacora.txt
+   85  echo "Acceso Concedido" > confidencial.sh
+   86  ls confidencial.sh
+   87  nano confidencial.sh
+   88  cd confidencial.sh
+   89  cd taller4_000610959
+   90  cd confidencial.sh
+   91  confidencial.sh
+   92  ls -l
+   93  chmod 755 confidencial.sh
+   94  ./confidencial.sh
+   95  ls -l
+   96  cat confidencial.sh
+   97  nano confidencial.sh
+   98  commit -m "Cuando intente leer el archivo con catme salio el error x"
+   99  mkdir caja fuerte
+  100  mkdir caja_fuerte
+  101  echo "Cuando intenté leer el archivo con cat me salió el error: Permiso denegado" >> bitacora.txt
+  102  cat bitacora.txt
+  103  echo "Cuando intenté abrir  el archivo con sudo salió el error: Permiso denegado" >> bitacora.txt
+  104  cat bitacora.txt
+  105  echo "Cuando intenté leer el archivo con cat teniendo permisos 000, el sistema respondió: cat: confidencial.sh: Permission denied" >> bitacora.txt
+  106  cat bitacora.txt
+  107  chmod 640 confidencial.sh
+  108  echo "El número octal es 640. El 6 es para el dueño (4 de lectura + 2 de escritura), el 4 es para el grupo (solo lectura) y el 0 es para otros (sin permisos)." >> bitacora.txt
+  109  cat bitacora.txt
+  110  cd caja_fuerte
+  111  chmod 777 caja_fuerte
+  112  mkdir CajaFuerte
+  113  chmod 777 CajaFuerte
+  114  cd taller4_000610959
+  115  ls -a
+  116  cd CajaFuerte
+  117  cd caja fuerte
+  118  touch oro.txt
+  119  ls -ld ~/taller4_000610959]/CajaFuerte
+  120  ls -ld taller4_000610959
+  121  cd taller4_000610959
+  122  ls -ld taller4_00061095
+  123  cd ~/taller4_000610959
+  124  mkdir CajaFuerte
+  125  chmod 777 CajaFuerte
+  126  cd CajaFuerte
+  127  touch oro.txt
+  128  cd taller4_000610959
+  129  cd~/taller4_000610959
+  130  ls -r
+  131  cd ..
+  132  ls -r
+  133  nano perfil_sistema.sh
+  134  echo "Punto 5: Se creó la carpeta CajaFuerte con permisos 777 (rwxrwxrwx), permitiendo acceso total a cualquier usuario. Dentro se creó el archivo oro.txt." >> bitacora.txt
+  135  cat bitacora.txt
+  136  [200~touch perfil_sistema.sh
+  137  chmod +x perfil_sistema.sh
+  138  nano perfil_sistema.sh~touch perfil_sistema.sh
+  139  chmod +x perfil_sistema.sh
+  140  nano perfil_sistema.sh
+  141  [200~touch datos1.txt datos2.txt notas.txt~touch datos1.txt datos2.txt notas.txt
+  142  touch datos1.txt datos2.txt notas.txt
+  143  ls
+  144  touch organizador.sh
+  145  chmod +x organizador.sh
+  146  nano organizador.sh
+  147  history > Evidencias.txt

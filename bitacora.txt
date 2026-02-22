@@ -1,0 +1,5 @@
+Cuando intenté leer el archivo con cat me salió el error: Permiso denegado
+Cuando intenté abrir  el archivo con sudo salió el error: Permiso denegado
+Cuando intenté leer el archivo con cat teniendo permisos 000, el sistema respondió: cat: confidencial.sh: Permission denied
+El número octal es 640. El 6 es para el dueño (4 de lectura + 2 de escritura), el 4 es para el grupo (solo lectura) y el 0 es para otros (sin permisos).
+Punto 5: Se creó la carpeta CajaFuerte con permisos 777 (rwxrwxrwx), permitiendo acceso total a cualquier usuario. Dentro se creó el archivo oro.txt.
